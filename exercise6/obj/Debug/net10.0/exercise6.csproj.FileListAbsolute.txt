@@ -1,0 +1,15 @@
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\bin\Debug\net10.0\exercise6.exe
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\bin\Debug\net10.0\exercise6.deps.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\bin\Debug\net10.0\exercise6.runtimeconfig.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\bin\Debug\net10.0\exercise6.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\bin\Debug\net10.0\exercise6.pdb
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.AssemblyInfoInputs.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.AssemblyInfo.cs
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.csproj.CoreCompileInputs.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.sourcelink.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\refint\exercise6.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.pdb
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\exercise6.genruntimeconfig.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\exercise6\obj\Debug\net10.0\ref\exercise6.dll

@@ -1,0 +1,15 @@
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\bin\Debug\net10.0\bowling_forts.exe
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\bin\Debug\net10.0\bowling_forts.deps.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\bin\Debug\net10.0\bowling_forts.runtimeconfig.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\bin\Debug\net10.0\bowling_forts.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\bin\Debug\net10.0\bowling_forts.pdb
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.AssemblyInfoInputs.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.AssemblyInfo.cs
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.csproj.CoreCompileInputs.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.sourcelink.json
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\refint\bowling_forts.dll
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.pdb
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\bowling_forts.genruntimeconfig.cache
+C:\Users\ponpo\Documents\GitHub\Programming-course-C-\bowling_forts\obj\Debug\net10.0\ref\bowling_forts.dll
