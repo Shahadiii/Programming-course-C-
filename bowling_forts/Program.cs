@@ -1,5 +1,5 @@
-﻿using System;
-
+﻿
+//bowling forts
 Random slump =  new Random();
 
 Console.WriteLine("Välkommen till bowling!");
@@ -127,46 +127,49 @@ for(int spelare = 0; spelare < antalSpelare; spelare++)
             }
         }
 }
-    for(int spelaren = 0; spelaren < antalSpelare; spelaren++)
-    {
+for(int spelaren = 0; spelaren < antalSpelare; spelaren++)
+{
     int rutan = 0;
-    int j = 0;  //vilken index vi är på
-    int tot = 0;        
-    
-    while(rutan <9) 
+    int j = 0;
+    int tot = 0;
+
+    while(rutan < 9)
     {
-        
         if(allaSlag[spelaren][j] == 10)
         {
-            tot += allaSlag[spelaren][j] + allaSlag[spelaren][j+1]  + allaSlag[spelaren][j+2];
+            // Strike
+            tot += 10 + allaSlag[spelaren][j+1]+ allaSlag[spelaren][j+2];
+
             j++;
         }
-        else if (allaSlag[spelaren][j] + allaSlag[spelaren][j+1] == 10)
+        else if(allaSlag[spelaren][j] + allaSlag[spelaren][j+1] == 10)
         {
-            tot += allaSlag[spelaren][j]  + allaSlag[spelaren][j+1]+ allaSlag[spelaren][j+2];
+            // Spärr
+            tot += 10 + allaSlag[spelaren][j+2];
+
             j += 2;
-            
         }
         else
         {
-            tot += allaSlag[spelaren][j]  + allaSlag[spelaren][j+1] ;
+            // Vanliga kast
+            tot += allaSlag[spelaren][j] + allaSlag[spelaren][j+1];
+
             j += 2;
-            
         }
+
         rutan++;
     }
-    
+
+    // Ruta 10
     for(int i = j; i < antalSlag[spelaren]; i++)
     {
         tot += allaSlag[spelaren][i];
-
     }
+
     totalPoang[spelaren] = tot;
-    
-    
-    Console.WriteLine("spelare " + (spelaren +1)+ " fick" + totalPoang[spelaren]+ " poäng. ");
-    }
 
+    Console.WriteLine("Spelare " + (spelaren + 1) + " fick " + tot + " poäng.");
+}
 
     
 

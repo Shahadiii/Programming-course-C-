@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../kap2/exercise2.1"
+		},
+		{
+			"name": "Planeter",
+			"path": "../exercise8/Planeter"
+		},
+		{
+			"name": "bowling_forts",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

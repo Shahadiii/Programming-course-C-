@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bowling_forts")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e6ffa52d4b9e6c014f45897c74a905a38e18259c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19de32d68e7330183647bbb4206bd68bd509b74b")]
 [assembly: System.Reflection.AssemblyProductAttribute("bowling_forts")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bowling_forts")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
